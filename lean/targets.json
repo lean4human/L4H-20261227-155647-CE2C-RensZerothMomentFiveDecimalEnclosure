@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261227-155647-CE2C-RensZerothMomentFiveDecimalEnclosure",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "a63593178715cc6e790390b781ea596f68107263d26a2379ecde7bae24aa7a27",
+      "source": {
+        "revision": "a07a2fda52441edaac5bc7f618d43b4cec5ae998",
+        "path": "README.md",
+        "sha256": "78af597f8faa00d91b0aea2bd2c53cd65977f115d8a4874036ff980be5b70c23",
+        "authors": [
+          "Davis Rens"
+        ],
+        "locator": "Section 8 item iv, page 19, zeroth-moment numerical value",
+        "prior_credit": "Rens asks for certification in Section 8(iv). The numerical benchmark continues Leavens's fixed-area work. The half-open rounding interval specifies the reported precision."
+      },
+      "reading": {
+        "en": {
+          "statement": "For $H_0=\\sup_{v>0} h(v)/v$, is $0.725285\\le H_0<0.725295$? This is the round-to-nearest interval, using half-up ties, for the value $0.72529$ reported on page 10.",
+          "title": "Five-decimal enclosure for the Einstein zeroth-moment constant",
+          "value": "This fixes the quantifier, normalization and interpretation of the selected source question."
+        },
+        "zh": {
+          "statement": "设 $H_0=\\sup_{v>0} h(v)/v$。是否有 $0.725285\\le H_0<0.725295$？按四舍五入约定，此区间对应第 10 页所报的 $0.72529$。",
+          "title": "爱因斯坦零阶矩常数的五位小数区间",
+          "value": "固定原文问题的量词、归一化与解释。"
+        }
+      }
+    }
+  }
 }
