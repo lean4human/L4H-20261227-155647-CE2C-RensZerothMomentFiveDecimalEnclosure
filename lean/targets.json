@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "a63593178715cc6e790390b781ea596f68107263d26a2379ecde7bae24aa7a27",
-      "source": {
-        "revision": "a07a2fda52441edaac5bc7f618d43b4cec5ae998",
-        "path": "README.md",
-        "sha256": "78af597f8faa00d91b0aea2bd2c53cd65977f115d8a4874036ff980be5b70c23",
-        "authors": [
-          "Davis Rens"
-        ],
-        "locator": "Section 8 item iv, page 19, zeroth-moment numerical value",
-        "prior_credit": "Rens asks for certification in Section 8(iv). The numerical benchmark continues Leavens's fixed-area work. The half-open rounding interval specifies the reported precision."
-      },
       "reading": {
         "en": {
           "statement": "For $H_0=\\sup_{v>0} h(v)/v$, is $0.725285\\le H_0<0.725295$? This is the round-to-nearest interval, using half-up ties, for the value $0.72529$ reported on page 10.",
@@ -35,7 +23,43 @@
           "title": "爱因斯坦零阶矩常数的五位小数区间",
           "value": "固定原文问题的量词、归一化与解释。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The endpoints zero and infinity are limiting cases, and the spectral comparison is only at positive ratios.",
+        "correspondence": {
+          "conclusion": "A rigorous enclosure would determine whether the reported zeroth-moment coefficient is reliable to the stated five decimal places.",
+          "correspondence": "This fixes the quantifier, normalization and interpretation of the selected source question.",
+          "definitions": "The paper defines the Einstein top spectral value by a self-adjoint pairing operator with diagonal renormalization. The Lean file takes a supremum over finite-support Rayleigh values.",
+          "hypotheses": "All spectral ratios are strictly positive.",
+          "reviewer": "site-review-p1NHRChjgUyeeUTmwb_52tvtgLJqN5YkSim5NT9IMOY",
+          "scope": "The exact infinite attractive operator of the source.",
+          "source_statement": "A rigorous enclosure would determine whether the reported zeroth-moment coefficient is reliable to the stated five decimal places."
+        },
+        "dependencies": "The source proves operator boundedness and the Rayleigh characterization. Finite support is dense in the unit sphere.",
+        "domains": "Positive real ratios in the isotropic Einstein model and the real moment order in the stated range.",
+        "evidence": {
+          "audit_sha256": "6872e92f8bd94166a1691083acf6f961ac7ebc0051be0f32023ca890ce05e661",
+          "owner_pull_request": 1,
+          "proposal_sha256": "00164409a2605c2413184e942415055d86ff95fcd1eafdb8be7e6a6fa958c8de"
+        },
+        "nonvacuity": "The first Matsubara frequency gives a positive single-coordinate test vector at every positive ratio.",
+        "preparer": "site-publication-a07a2fda52441edaac5bc7f618d43b4cec5ae998",
+        "reviewer": "site-review-p1NHRChjgUyeeUTmwb_52tvtgLJqN5YkSim5NT9IMOY",
+        "source_sha256": "78af597f8faa00d91b0aea2bd2c53cd65977f115d8a4874036ff980be5b70c23",
+        "target_digest": "a63593178715cc6e790390b781ea596f68107263d26a2379ecde7bae24aa7a27"
+      },
+      "source": {
+        "authors": [
+          "Davis Rens"
+        ],
+        "locator": "Section 8 item iv, page 19, zeroth-moment numerical value",
+        "path": "README.md",
+        "prior_credit": "Rens asks for certification in Section 8(iv). The numerical benchmark continues Leavens's fixed-area work. The half-open rounding interval specifies the reported precision.",
+        "revision": "a07a2fda52441edaac5bc7f618d43b4cec5ae998",
+        "sha256": "78af597f8faa00d91b0aea2bd2c53cd65977f115d8a4874036ff980be5b70c23"
+      },
+      "state": "ready",
+      "target_digest": "a63593178715cc6e790390b781ea596f68107263d26a2379ecde7bae24aa7a27"
     }
   }
 }
