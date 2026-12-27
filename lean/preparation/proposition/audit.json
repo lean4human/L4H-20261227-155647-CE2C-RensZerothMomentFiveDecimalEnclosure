@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The endpoint the zero ratio never participates. A supremum can be enclosed without proving it is attained. The two decimal endpoints have their advertised closed and open senses.",
+      "clause": "exact-scope",
+      "conclusion": "The bounds are precisely 0.725285 inclusive and 0.725295 exclusive. This defines the five-decimal half-up enclosure of 0.72529.",
+      "definitions": "For each weight equal to twice its index plus one, substituting each spectral coordinate expressed as the square root of its weight times the corresponding variational coordinate into equation (7) gives the weighted norm, the two pairing summands, and the subtraction of twice the squared variational coordinate times the transfer sum from 1 through i. The equality case of the Kronecker factor removes the zero-transfer term.",
+      "dependencies": "Lemma 2(d) identifies the operator top with the supremum of its finite compressions. Its density proof justifies ranging over every finite size and every normalized vector, with no fixed cutoff.",
+      "hypotheses": "The model is the linearized isotropic Einstein case with zero Coulomb pseudopotential. The ratios in the target are positive reals, so the quotients are defined and the Einstein kernel is positive and summable.",
+      "nonvacuity": "At unit ratio and a one-dimensional unit vector, the squared norm is one and the Rayleigh value is one half. Theorem 8 at order zero gives a finite upper bound.",
+      "quantifiers": "The supremum ranges over all positive real ratios v, and for each ratio over all normalized finite-support vectors at all finite sizes.",
+      "scope_and_credit": "The definitions and the unresolved certification are attributed to Davis Rens in the fixed v1. Equation (7) credits the operator model to Kiessling, Altshuler, and Yuzbashyan. The source has no certified solution.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "00164409a2605c2413184e942415055d86ff95fcd1eafdb8be7e6a6fa958c8de",
+  "repository": "lean4human/L4H-20261227-155647-CE2C-RensZerothMomentFiveDecimalEnclosure",
+  "reviewer_operation": "site-review-p1NHRChjgUyeeUTmwb_52tvtgLJqN5YkSim5NT9IMOY",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Section 8(iv), PDF page 19, leaves the zeroth-order constant uncertified. The paragraph after Theorem 8 on page 10 gives 0.72529 as an uncertified approximation. The reviewed enclosure asks for certification to exactly those five decimal places. Lemma 2(d) identifies the operator top with the supremum of its finite compressions. Its density proof justifies ranging over every finite size and every normalized vector, with no fixed cutoff.",
+  "source_digest": "78af597f8faa00d91b0aea2bd2c53cd65977f115d8a4874036ff980be5b70c23",
+  "target_id": "proposition"
+}
